@@ -10,8 +10,7 @@ A soma dos dígitos da matrícula foi multiplicada pelo sucessor do número form
 da matrícula. O resultado foi reduzido módulo 129.
 O número obtido indicou posição do grafo na lista fornecida pelo professor e disponível em https://docs.google.com/spreadsheets/u/0/d/1-6HWzwL5MBoRuusXhon9PzDnu9aQNg27ZSDP4aY-VzQ/edit .
 
-$$f(M) = \big(Soma dos dígitos de matrícula \times (dois últimos dígitos + 1)\big) \bmod 129$$
-
+$$f(M) = \big(\text{Soma dos dígitos de matrícula} \times (\text{dois últimos dígitos} + 1)\big) \bmod 129$$
 
 Para a matrícula $M = 221215974$:
 
