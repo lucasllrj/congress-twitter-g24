@@ -3,6 +3,25 @@ Análise estrutural e aplicação de algoritmos em um grafo direcional o qual re
 
 Nessa base de dados, uma aresta dirigida descreve a influência do vértice em outro e o peso é a probabilidade estimada dessa influência.
 
+## Determinação do grafo
+
+Esta base de dados foi designada para o trabalho por um cálculo a partir do número de matrícula do aluno.
+A soma dos dígitos da matrícula foi multiplicada pelo sucessor do número formado pelos dois últimos dígitos
+da matrícula. O resultado foi reduzido módulo 129.
+O número obtido indicou posição do grafo na lista fornecida pelo professor e disponível em https://docs.google.com/spreadsheets/u/0/d/1-6HWzwL5MBoRuusXhon9PzDnu9aQNg27ZSDP4aY-VzQ/edit .
+
+$$f(M) = \big(S(M) \times (d(M) + 1)\big) \bmod 129$$
+
+em que $S(M)$ é a soma dos dígitos da matrícula $M$ e $d(M)$ é o número formado pelos seus dois últimos dígitos.
+
+Para a matrícula $M = 221215974$:
+
+- soma dos dígitos: $S(M) = 2+2+1+2+1+5+9+7+4 = 33$
+- dois últimos dígitos: $d(M) = 74$, e o sucessor é $74 + 1 = 75$
+- produto: $33 \times 75 = 2475$
+- resto da divisão por 129: $2475 = 129 \times 19 + 24$, logo $f(M) = 24$
+
+Portanto, o grafo designado é o **G24 (congress-twitter)**.
 ## Estrutura do repositório
 
 ```
